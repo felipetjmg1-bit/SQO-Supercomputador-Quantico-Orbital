@@ -96,6 +96,6 @@ Consulte o [baseline de engenharia](docs/ENGINEERING_BASELINE.md) para maturidad
 - [Política de segurança](SECURITY.md)
 - [Histórico de alterações](CHANGELOG.md)
 - [Como citar este projeto](CITATION.cff)
-- [Pipeline de CI](.github/workflows/ci.yml)
+- [Validação documental no GitHub Actions](.github/workflows/docs-validation.yml)
 
 A maturidade e as capacidades descritas devem corresponder ao código e às evidências disponíveis. Consulte o baseline antes de reproduzir, integrar ou divulgar resultados.
